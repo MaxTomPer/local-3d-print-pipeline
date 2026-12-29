@@ -1,0 +1,4 @@
+Plaintext
+trimesh>=4.4.0
+numpy>=1.26.0
+scipy>=1.13.0
